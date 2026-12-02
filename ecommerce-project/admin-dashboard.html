@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bảng điều khiển quản trị | LumiWear</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="admin-body">
+  <div class="admin-layout">
+    <aside class="admin-sidebar">
+      <a class="logo" href="admin-dashboard.html"><i class="fa-solid fa-shirt"></i> LumiWear</a>
+      <nav class="admin-nav" aria-label="Điều hướng quản trị">
+        <a href="admin-dashboard.html"><i class="fa-solid fa-chart-line"></i> Tổng quan</a>
+        <a href="admin-products.html"><i class="fa-solid fa-box"></i> Sản phẩm</a>
+        <a href="admin-orders.html"><i class="fa-solid fa-receipt"></i> Đơn hàng</a>
+        <a href="admin-users.html"><i class="fa-solid fa-users"></i> Khách hàng</a>
+      </nav>
+      <button class="btn btn-ghost btn-block" type="button" data-admin-logout><i class="fa-solid fa-right-from-bracket"></i> Đăng xuất</button>
+    </aside>
+    <main class="admin-main">
+      <div class="admin-header">
+        <div>
+          <p class="eyebrow">Tổng quan cửa hàng</p>
+          <h1>Bảng điều khiển</h1>
+        </div>
+        <a class="btn btn-primary" href="index.html">Xem cửa hàng</a>
+      </div>
+      <section id="dashboard-metrics" class="metric-grid" aria-label="Chỉ số bảng điều khiển"></section>
+      <section class="admin-panel dashboard-filter-panel">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Bộ lọc doanh thu</p>
+            <h2>Thống kê doanh thu</h2>
+          </div>
+        </div>
+        <div class="admin-filter-bar">
+          <label>Ngày bắt đầu<input id="dashboard-start" type="date"></label>
+          <label>Ngày kết thúc<input id="dashboard-end" type="date"></label>
+          <label>Tháng<input id="dashboard-month" type="month"></label>
+          <label>Năm<input id="dashboard-year" type="number" min="2020" max="2100" placeholder="2026"></label>
+          <button id="dashboard-filter-button" class="btn btn-primary" type="button">Áp dụng</button>
+        </div>
+      </section>
+      <section id="dashboard-insights" class="dashboard-insights" aria-label="Thống kê nâng cao"></section>
+      <section class="admin-panel">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Hoạt động mới nhất</p>
+            <h2>Đơn hàng gần đây</h2>
+          </div>
+          <a class="text-link" href="admin-orders.html">Quản lý đơn hàng</a>
+        </div>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr><th>Mã đơn</th><th>Khách hàng</th><th>Ngày</th><th>Tổng tiền</th><th>Trạng thái</th></tr>
+            </thead>
+            <tbody id="recent-orders-body"></tbody>
+          </table>
+        </div>
+      </section>
+    </main>
+  </div>
+  <script src="js/data.js"></script>
+  <script src="js/api.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script src="js/admin.js"></script>
+</body>
+</html>

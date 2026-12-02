@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quản lý khách hàng | LumiWear</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="admin-body">
+  <div class="admin-layout">
+    <aside class="admin-sidebar">
+      <a class="logo" href="admin-dashboard.html"><i class="fa-solid fa-shirt"></i> LumiWear</a>
+      <nav class="admin-nav" aria-label="Điều hướng quản trị">
+        <a href="admin-dashboard.html"><i class="fa-solid fa-chart-line"></i> Tổng quan</a>
+        <a href="admin-products.html"><i class="fa-solid fa-box"></i> Sản phẩm</a>
+        <a href="admin-orders.html"><i class="fa-solid fa-receipt"></i> Đơn hàng</a>
+        <a href="admin-users.html"><i class="fa-solid fa-users"></i> Khách hàng</a>
+      </nav>
+      <button class="btn btn-ghost btn-block" type="button" data-admin-logout><i class="fa-solid fa-right-from-bracket"></i> Đăng xuất</button>
+    </aside>
+    <main class="admin-main">
+      <div class="admin-header">
+        <div>
+          <p class="eyebrow">Khách hàng</p>
+          <h1>Người dùng</h1>
+        </div>
+      </div>
+      <p id="admin-notice" class="form-message"></p>
+      <div class="admin-two-column">
+        <section class="admin-panel">
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr><th>ID</th><th>Tên</th><th>Email</th><th>Điện thoại</th><th>Ngày đăng ký</th><th>Thao tác</th></tr>
+              </thead>
+              <tbody id="admin-users-body"></tbody>
+            </table>
+          </div>
+        </section>
+        <aside id="user-details" class="admin-panel user-details"></aside>
+      </div>
+    </main>
+  </div>
+  <script src="js/data.js"></script>
+  <script src="js/api.js"></script>
+  <script src="js/admin.js"></script>
+</body>
+</html>

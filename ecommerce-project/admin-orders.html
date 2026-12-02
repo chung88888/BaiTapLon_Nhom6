@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quản lý đơn hàng | LumiWear</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="admin-body">
+  <div class="admin-layout">
+    <aside class="admin-sidebar">
+      <a class="logo" href="admin-dashboard.html"><i class="fa-solid fa-shirt"></i> LumiWear</a>
+      <nav class="admin-nav" aria-label="Điều hướng quản trị">
+        <a href="admin-dashboard.html"><i class="fa-solid fa-chart-line"></i> Tổng quan</a>
+        <a href="admin-products.html"><i class="fa-solid fa-box"></i> Sản phẩm</a>
+        <a href="admin-orders.html"><i class="fa-solid fa-receipt"></i> Đơn hàng</a>
+        <a href="admin-users.html"><i class="fa-solid fa-users"></i> Khách hàng</a>
+      </nav>
+      <button class="btn btn-ghost btn-block" type="button" data-admin-logout><i class="fa-solid fa-right-from-bracket"></i> Đăng xuất</button>
+    </aside>
+    <main class="admin-main">
+      <div class="admin-header">
+        <div>
+          <p class="eyebrow">Xử lý đơn hàng</p>
+          <h1>Đơn hàng</h1>
+        </div>
+      </div>
+      <p id="admin-notice" class="form-message"></p>
+      <section class="admin-panel">
+        <div class="admin-filter-bar order-management-filters">
+          <label>Tìm kiếm
+            <input id="admin-order-search" type="search" placeholder="Mã đơn, khách hàng, số điện thoại">
+          </label>
+          <label>Trạng thái
+            <select id="admin-order-status-filter">
+              <option value="">Tất cả trạng thái</option>
+            </select>
+          </label>
+          <button id="admin-order-filter-button" class="btn btn-primary" type="button">Lọc</button>
+        </div>
+        <div class="table-wrap wide-table">
+          <table>
+            <thead>
+              <tr><th>Mã đơn</th><th>Khách hàng</th><th>Sản phẩm</th><th>Tổng tiền</th><th>Thanh toán</th><th>Trạng thái</th><th>Ngày</th><th>Chi tiết</th></tr>
+            </thead>
+            <tbody id="admin-orders-body"></tbody>
+          </table>
+        </div>
+      </section>
+      <section id="admin-order-detail" class="admin-panel order-detail-panel">
+        <p class="muted">Chọn một đơn hàng để xem đầy đủ thông tin giao hàng, thanh toán và sản phẩm.</p>
+      </section>
+    </main>
+  </div>
+  <script src="js/data.js"></script>
+  <script src="js/api.js"></script>
+  <script src="js/admin.js"></script>
+</body>
+</html>

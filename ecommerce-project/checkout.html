@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Thanh toán | LumiWear</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="top-strip">Miễn phí vận chuyển cho đơn hàng trên $300</div>
+    <div class="container nav-shell">
+      <a class="logo" href="index.html"><i class="fa-solid fa-shirt"></i> LumiWear</a>
+      <button class="nav-toggle" type="button" aria-controls="primary-nav" aria-expanded="false" aria-label="Mở menu điều hướng"><i class="fa-solid fa-bars"></i></button>
+      <nav id="primary-nav" class="nav-links" aria-label="Điều hướng chính">
+        <a href="index.html">Trang chủ</a><a href="products.html">Sản phẩm</a><a href="orders.html">Đơn hàng</a><a href="admin-login.html">Quản trị</a>
+      </nav>
+      <form class="site-search" role="search">
+        <input type="search" name="search" placeholder="Tìm kiếm sản phẩm" aria-label="Tìm kiếm sản phẩm">
+        <button type="submit" aria-label="Tìm kiếm"><i class="fa-solid fa-magnifying-glass"></i></button>
+      </form>
+      <a class="cart-link" href="cart.html" aria-label="Mở giỏ hàng"><i class="fa-solid fa-cart-shopping"></i><span data-cart-count>0</span></a>
+      <div class="auth-actions" data-auth-area></div>
+    </div>
+  </header>
+
+  <main class="section">
+    <div class="container">
+      <div class="page-title">
+        <p class="eyebrow">Thanh toán demo an toàn</p>
+        <h1>Thanh toán</h1>
+      </div>
+      <div class="checkout-layout">
+        <form id="checkout-form" class="form-stack checkout-form" novalidate>
+          <div class="form-message" data-form-message></div>
+          <label for="fullName">Họ tên người nhận</label>
+          <input id="fullName" name="fullName" type="text">
+          <label for="phone">Số điện thoại</label>
+          <input id="phone" name="phone" type="tel">
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email">
+          <label for="province">Tỉnh / Thành phố</label>
+          <select id="province" name="province">
+            <option value="">Chọn Tỉnh / Thành phố</option>
+          </select>
+          <label for="district">Quận / Huyện</label>
+          <select id="district" name="district" disabled>
+            <option value="">Chọn Quận / Huyện</option>
+          </select>
+          <label for="ward">Xã / Phường</label>
+          <select id="ward" name="ward" disabled>
+            <option value="">Chọn Xã / Phường</option>
+          </select>
+          <label for="addressDetail">Địa chỉ cụ thể</label>
+          <textarea id="addressDetail" name="addressDetail" rows="3" placeholder="Số nhà, tên đường, thôn/xóm nếu có"></textarea>
+          <div class="address-map-block">
+            <div class="location-toolbar">
+              <button id="use-location-button" class="btn btn-ghost" type="button">
+                <i class="fa-solid fa-location-crosshairs"></i> Dùng vị trí hiện tại của tôi
+              </button>
+            </div>
+            <p id="location-message" class="location-message">Thêm vị trí trên bản đồ giúp giao hàng chính xác hơn.</p>
+            <div id="checkout-map" class="checkout-map" aria-label="Bản đồ vị trí giao hàng"></div>
+            <p id="location-coordinates" class="location-coordinates">Chưa chọn vị trí trên bản đồ.</p>
+            <input id="latitude" name="latitude" type="hidden">
+            <input id="longitude" name="longitude" type="hidden">
+            <input id="mapLink" name="mapLink" type="hidden">
+          </div>
+          <label for="note">Ghi chú đơn hàng</label>
+          <textarea id="note" name="note" rows="3" placeholder="Ghi chú giao hàng, không bắt buộc"></textarea>
+          <label for="paymentMethod">Phương thức thanh toán</label>
+          <select id="paymentMethod" name="paymentMethod">
+            <option value="">Chọn phương thức thanh toán</option>
+            <option value="Thanh toán khi nhận hàng COD">Thanh toán khi nhận hàng COD</option>
+            <option value="Chuyển khoản ngân hàng">Chuyển khoản ngân hàng</option>
+            <option value="Ví điện tử">Ví điện tử</option>
+          </select>
+          <button class="btn btn-primary btn-block" type="submit">Đặt hàng</button>
+        </form>
+        <aside id="checkout-summary" class="summary-card" aria-label="Tóm tắt đơn hàng"></aside>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer simple-footer"><p>Cửa hàng demo LumiWear</p></footer>
+  <script src="js/data.js"></script>
+  <script src="js/api.js"></script>
+  <script src="js/address.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="js/checkout.js"></script>
+</body>
+</html>

@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Đăng nhập quản trị | LumiWear</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="admin-login-page">
+  <main class="auth-page">
+    <section class="auth-card">
+      <a class="logo auth-logo" href="index.html"><i class="fa-solid fa-shirt"></i> LumiWear</a>
+      <p class="eyebrow">Bảng quản trị</p>
+      <h1>Đăng nhập quản trị</h1>
+      <form id="admin-login-form" class="form-stack" novalidate>
+        <div class="form-message" data-form-message></div>
+        <label for="email">Email quản trị</label>
+        <input id="email" name="email" type="email" placeholder="admin@example.com">
+        <label for="password">Mật khẩu</label>
+        <input id="password" name="password" type="password" placeholder="Mật khẩu quản trị">
+        <button class="btn btn-primary btn-block" type="submit">Đăng nhập vào bảng điều khiển</button>
+      </form>
+      <p class="auth-switch"><a href="index.html">Quay lại cửa hàng</a></p>
+    </section>
+  </main>
+  <script src="js/data.js"></script>
+  <script src="js/api.js"></script>
+  <script src="js/admin.js"></script>
+</body>
+</html>

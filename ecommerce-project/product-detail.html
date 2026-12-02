@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chi tiết sản phẩm | LumiWear</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="top-strip">Miễn phí vận chuyển cho đơn hàng trên $300</div>
+    <div class="container nav-shell">
+      <a class="logo" href="index.html"><i class="fa-solid fa-shirt"></i> LumiWear</a>
+      <button class="nav-toggle" type="button" aria-controls="primary-nav" aria-expanded="false" aria-label="Mở menu điều hướng"><i class="fa-solid fa-bars"></i></button>
+      <nav id="primary-nav" class="nav-links" aria-label="Điều hướng chính">
+        <a href="index.html">Trang chủ</a><a href="products.html">Sản phẩm</a><a href="orders.html">Đơn hàng</a><a href="admin-login.html">Quản trị</a>
+      </nav>
+      <form class="site-search" role="search">
+        <input type="search" name="search" placeholder="Tìm kiếm sản phẩm" aria-label="Tìm kiếm sản phẩm">
+        <button type="submit" aria-label="Tìm kiếm"><i class="fa-solid fa-magnifying-glass"></i></button>
+      </form>
+      <a class="cart-link" href="cart.html" aria-label="Mở giỏ hàng"><i class="fa-solid fa-cart-shopping"></i><span data-cart-count>0</span></a>
+      <div class="auth-actions" data-auth-area></div>
+    </div>
+  </header>
+
+  <main>
+    <section class="section">
+      <div class="container">
+        <div id="product-detail-content" class="product-detail"></div>
+      </div>
+    </section>
+    <section class="section section-muted">
+      <div class="container">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Sản phẩm liên quan</p>
+            <h2>Sản phẩm tương tự</h2>
+          </div>
+        </div>
+        <div id="similar-products" class="product-grid"></div>
+      </div>
+    </section>
+    <section id="product-reviews" class="section">
+      <div class="container">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Đánh giá</p>
+            <h2>Đánh giá người dùng</h2>
+          </div>
+        </div>
+        <div id="product-review-summary" class="review-summary"></div>
+        <div id="product-review-form" class="review-form-area"></div>
+        <div id="product-review-list" class="review-grid"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer simple-footer"><p>Cửa hàng demo LumiWear</p></footer>
+  <script src="js/data.js"></script>
+  <script src="js/api.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/products.js"></script>
+</body>
+</html>

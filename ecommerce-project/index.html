@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LumiWear | Cửa hàng thời trang trực tuyến</title>
+  <link rel="preconnect" href="https://cdnjs.cloudflare.com">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="top-strip">Miễn phí vận chuyển cho đơn hàng trên $300</div>
+    <div class="container nav-shell">
+      <a class="logo" href="index.html"><i class="fa-solid fa-shirt"></i> LumiWear</a>
+      <button class="nav-toggle" type="button" aria-controls="primary-nav" aria-expanded="false" aria-label="Mở menu điều hướng">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+      <nav id="primary-nav" class="nav-links" aria-label="Điều hướng chính">
+        <a href="index.html">Trang chủ</a>
+        <a href="products.html">Sản phẩm</a>
+        <a href="orders.html">Đơn hàng</a>
+        <a href="admin-login.html">Quản trị</a>
+      </nav>
+      <form class="site-search" role="search">
+        <input type="search" name="search" placeholder="Tìm áo, đầm, jeans, phụ kiện" aria-label="Tìm kiếm sản phẩm">
+        <button type="submit" aria-label="Tìm kiếm"><i class="fa-solid fa-magnifying-glass"></i></button>
+      </form>
+      <a class="cart-link" href="cart.html" aria-label="Mở giỏ hàng">
+        <i class="fa-solid fa-cart-shopping"></i>
+        <span data-cart-count>0</span>
+      </a>
+      <div class="auth-actions" data-auth-area></div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-showcase">
+        <div class="hero-intro">
+          <p class="eyebrow">Thời trang hiện đại, chất liệu đẹp, ưu đãi mỗi ngày</p>
+          <h1>LumiWear</h1>
+          <p>Làm mới tủ đồ với áo thun, sơ mi, hoodie, jeans, đầm, chân váy và phụ kiện được chọn lọc cho phong cách hằng ngày.</p>
+          <div class="button-row">
+            <a class="btn btn-primary" href="products.html"><i class="fa-solid fa-store"></i> Mua sắm ngay</a>
+            <a class="btn btn-ghost" href="#featured-products">Xem sản phẩm nổi bật</a>
+          </div>
+        </div>
+        <div class="hero-category-grid" aria-label="Danh mục thời trang nổi bật">
+          <a class="hero-category-card hero-card-large" href="products.html?category=Thời trang nữ">
+            <img src="images/elden-ring-game.svg" alt="Bộ sưu tập thời trang nữ">
+            <span>Thời trang nữ</span>
+          </a>
+          <a class="hero-category-card" href="products.html?category=Áo khoác">
+            <img src="images/spiderman-game.svg" alt="Áo khoác cao cấp">
+            <span>Áo khoác</span>
+          </a>
+          <a class="hero-category-card" href="products.html?category=Áo thun">
+            <img src="images/ps5-console.svg" alt="Áo thun form rộng">
+            <span>Áo thun</span>
+          </a>
+          <a class="hero-category-card hero-card-wide" href="products.html?category=Phụ kiện">
+            <img src="images/switch-oled.svg" alt="Phụ kiện thời trang">
+            <span>Phụ kiện</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Mua theo danh mục</p>
+            <h2>Danh mục nổi bật</h2>
+          </div>
+          <a class="text-link" href="products.html">Xem tất cả</a>
+        </div>
+        <div id="category-list" class="category-grid"></div>
+      </div>
+    </section>
+
+    <section id="featured-products" class="section section-muted">
+      <div class="container">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Gợi ý hôm nay</p>
+            <h2>Sản phẩm nổi bật</h2>
+          </div>
+          <a class="text-link" href="products.html">Xem sản phẩm</a>
+        </div>
+        <div class="product-grid" data-home-products="featured"></div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container split-promo">
+        <div>
+          <p class="eyebrow">Khuyến mãi cuối tuần</p>
+          <h2>Phối outfit mới và tiết kiệm hơn.</h2>
+          <p>Kết hợp áo khoác, jeans và phụ kiện để tạo set đồ chỉn chu cho công sở, dạo phố hoặc cuối tuần.</p>
+          <a class="btn btn-accent" href="products.html?category=Áo khoác"><i class="fa-solid fa-bolt"></i> Săn ưu đãi</a>
+        </div>
+        <div class="promo-panel">
+          <span>Lên đến</span>
+          <strong>29%</strong>
+          <em>giảm cho sản phẩm chọn lọc</em>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-muted">
+      <div class="container"> 
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Được săn đón</p>
+            <h2>Sản phẩm bán chạy</h2>
+          </div>
+        </div>
+        <div class="product-grid" data-home-products="best"></div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Hàng mới về</p>
+            <h2>Sản phẩm mới</h2>
+          </div>
+        </div>
+        <div class="product-grid" data-home-products="new"></div>
+      </div>
+    </section>
+
+    <section class="section section-muted">
+      <div class="container">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Phản hồi khách hàng</p>
+            <h2>Đánh giá khách hàng</h2>
+          </div>
+        </div>
+        <div class="review-grid">
+          <article class="review-card">
+            <div class="rating">★★★★★</div>
+            <p>"Áo thun cotton dày vừa, form rộng đẹp và màu đúng như hình. Đặt hàng rất nhanh."</p>
+            <strong>Minh Trần</strong>
+          </article>
+          <article class="review-card">
+            <div class="rating">★★★★★</div>
+            <p>"Đầm linen mặc nhẹ, phần địa chỉ giao hàng chọn rõ ràng nên nhận hàng thuận tiện."</p>
+            <strong>Sophia Nguyễn</strong>
+          </article>
+          <article class="review-card">
+            <div class="rating">★★★★☆</div>
+            <p>"Jeans co giãn tốt, giỏ hàng hiển thị size và màu sắc rõ ràng trước khi thanh toán."</p>
+            <strong>Jason Lê</strong>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <a class="logo footer-logo" href="index.html"><i class="fa-solid fa-shirt"></i> LumiWear</a>
+        <p>Dự án thương mại điện tử demo cho quần áo, phụ kiện và phong cách thời trang hiện đại.</p>
+      </div>
+      <div>
+        <h3>Mua sắm</h3>
+        <a href="products.html">Sản phẩm</a>
+        <a href="cart.html">Giỏ hàng</a>
+        <a href="orders.html">Đơn hàng</a>
+      </div>
+      <div>
+        <h3>Tài khoản</h3>
+        <a href="login.html">Đăng nhập</a>
+        <a href="register.html">Đăng ký</a>
+        <a href="admin-login.html">Đăng nhập quản trị</a>
+      </div>
+      <form id="newsletter-form" class="newsletter">
+        <h3>Nhận tin ưu đãi</h3>
+        <label for="newsletter-email">Email</label>
+        <div>
+          <input id="newsletter-email" type="email" required placeholder="ban@example.com">
+          <button type="submit" aria-label="Đăng ký nhận tin"><i class="fa-solid fa-paper-plane"></i></button>
+        </div>
+      </form>
+    </div>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/api.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/products.js"></script>
+</body>
+</html>

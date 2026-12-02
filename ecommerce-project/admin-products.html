@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quản lý sản phẩm | LumiWear</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="admin-body">
+  <div class="admin-layout">
+    <aside class="admin-sidebar">
+      <a class="logo" href="admin-dashboard.html"><i class="fa-solid fa-shirt"></i> LumiWear</a>
+      <nav class="admin-nav" aria-label="Điều hướng quản trị">
+        <a href="admin-dashboard.html"><i class="fa-solid fa-chart-line"></i> Tổng quan</a>
+        <a href="admin-products.html"><i class="fa-solid fa-box"></i> Sản phẩm</a>
+        <a href="admin-orders.html"><i class="fa-solid fa-receipt"></i> Đơn hàng</a>
+        <a href="admin-users.html"><i class="fa-solid fa-users"></i> Khách hàng</a>
+      </nav>
+      <button class="btn btn-ghost btn-block" type="button" data-admin-logout><i class="fa-solid fa-right-from-bracket"></i> Đăng xuất</button>
+    </aside>
+    <main class="admin-main">
+      <div class="admin-header">
+        <div>
+          <p class="eyebrow">Quản lý danh mục</p>
+          <h1>Sản phẩm</h1>
+        </div>
+        <button id="add-product-button" class="btn btn-primary" type="button"><i class="fa-solid fa-plus"></i> Thêm sản phẩm</button>
+      </div>
+      <p id="admin-notice" class="form-message"></p>
+      <section class="admin-panel">
+        <h2 id="product-form-title">Thêm sản phẩm</h2>
+        <form id="product-form" class="admin-product-form" novalidate>
+          <input type="hidden" name="productId">
+          <label>Tên sản phẩm<input name="name" type="text"></label>
+          <label>Danh mục<input name="category" type="text" list="category-options"></label>
+          <datalist id="category-options">
+            <option value="Thời trang nam"><option value="Thời trang nữ"><option value="Áo thun"><option value="Áo sơ mi"><option value="Áo hoodie"><option value="Áo khoác"><option value="Quần jeans"><option value="Quần dài"><option value="Đầm"><option value="Chân váy"><option value="Đồ thể thao"><option value="Phụ kiện">
+          </datalist>
+          <label>Giá bán<input name="price" type="number" min="1"></label>
+          <label>Giá cũ<input name="oldPrice" type="number" min="1"></label>
+          <label>Tồn kho<input name="stock" type="number" min="0"></label>
+          <label>Đường dẫn ảnh<input name="image" type="text" placeholder="images/product-placeholder.svg"></label>
+          <label>Đánh giá<input name="rating" type="number" min="1" max="5" step="0.1" value="4.5"></label>
+          <label>Nhãn<input name="badge" type="text" placeholder="Mới"></label>
+          <label class="span-2">Size có sẵn<input name="sizes" type="text" placeholder="S, M, L, XL, XXL"></label>
+          <label class="span-2">Màu sắc<input name="colors" type="text" placeholder="Đen, Trắng, Be"></label>
+          <label>Chất liệu<input name="material" type="text" placeholder="Cotton, denim, linen..."></label>
+          <label>Thương hiệu<input name="brand" type="text" placeholder="LumiWear"></label>
+          <label>Form dáng<input name="fitType" type="text" placeholder="Vừa vặn"></label>
+          <label>Hướng dẫn giặt<input name="washingInstructions" type="text" placeholder="Giặt nhẹ, phơi trong bóng râm"></label>
+          <label class="span-2">Mô tả<textarea name="description" rows="3"></textarea></label>
+          <label class="span-2">Thông số<textarea name="specs" rows="4" placeholder="Mỗi dòng một thông số"></textarea></label>
+          <label class="checkbox-line"><input name="featured" type="checkbox"> Nổi bật</label>
+          <label class="checkbox-line"><input name="bestSeller" type="checkbox"> Bán chạy</label>
+          <label class="checkbox-line"><input name="newArrival" type="checkbox"> Hàng mới</label>
+          <div class="form-actions span-2">
+            <button class="btn btn-primary" type="submit">Lưu sản phẩm</button>
+            <button id="cancel-product-edit" class="btn btn-ghost" type="button">Hủy</button>
+          </div>
+        </form>
+      </section>
+      <section class="admin-panel">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Kho hàng</p>
+            <h2>Bảng sản phẩm</h2>
+          </div>
+        </div>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr><th>ID</th><th>Ảnh</th><th>Tên</th><th>Danh mục</th><th>Thương hiệu</th><th>Giá</th><th>Tồn kho</th><th>Thao tác</th></tr>
+            </thead>
+            <tbody id="admin-products-body"></tbody>
+          </table>
+        </div>
+      </section>
+    </main>
+  </div>
+  <script src="js/data.js"></script>
+  <script src="js/api.js"></script>
+  <script src="js/admin.js"></script>
+</body>
+</html>

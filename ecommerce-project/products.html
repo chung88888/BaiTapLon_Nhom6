@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sản phẩm | LumiWear</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="top-strip">Miễn phí vận chuyển cho đơn hàng trên $300</div>
+    <div class="container nav-shell">
+      <a class="logo" href="index.html"><i class="fa-solid fa-shirt"></i> LumiWear</a>
+      <button class="nav-toggle" type="button" aria-controls="primary-nav" aria-expanded="false" aria-label="Mở menu điều hướng"><i class="fa-solid fa-bars"></i></button>
+      <nav id="primary-nav" class="nav-links" aria-label="Điều hướng chính">
+        <a href="index.html">Trang chủ</a><a href="products.html">Sản phẩm</a><a href="orders.html">Đơn hàng</a><a href="admin-login.html">Quản trị</a>
+      </nav>
+      <form class="site-search" role="search">
+        <input type="search" name="search" placeholder="Tìm kiếm sản phẩm" aria-label="Tìm kiếm sản phẩm">
+        <button type="submit" aria-label="Tìm kiếm"><i class="fa-solid fa-magnifying-glass"></i></button>
+      </form>
+      <a class="cart-link" href="cart.html" aria-label="Mở giỏ hàng"><i class="fa-solid fa-cart-shopping"></i><span data-cart-count>0</span></a>
+      <div class="auth-actions" data-auth-area></div>
+    </div>
+  </header>
+
+  <main class="catalog-page">
+    <section class="catalog-banner" aria-label="Bộ sưu tập sản phẩm">
+      <div class="catalog-banner-content">
+        <p class="eyebrow">Bộ sưu tập LumiWear</p>
+        <h1 id="catalog-banner-title">Tất cả sản phẩm</h1>
+      </div>
+    </section>
+
+    <section class="section catalog-section">
+    <div class="container">
+      <div class="page-title catalog-title">
+        <div>
+          <p class="eyebrow">Danh mục sản phẩm</p>
+          <h2 id="catalog-page-title">Tất cả sản phẩm</h2>
+        </div>
+        <p id="product-count" class="muted">0 sản phẩm</p>
+      </div>
+      <section class="filter-bar" aria-label="Bộ lọc sản phẩm">
+        <label>
+          Danh mục
+          <select id="category-filter"></select>
+        </label>
+        <label>
+          Sắp xếp
+          <select id="sort-filter">
+            <option value="featured">Nổi bật</option>
+            <option value="low-high">Giá thấp đến cao</option>
+            <option value="high-low">Giá cao đến thấp</option>
+            <option value="rating">Đánh giá cao nhất</option>
+          </select>
+        </label>
+      </section>
+      <div id="products-grid" class="product-grid catalog-grid"></div>
+    </div>
+    </section>
+  </main>
+
+  <footer class="site-footer simple-footer">
+    <p>Cửa hàng demo LumiWear</p>
+  </footer>
+  <script src="js/data.js"></script>
+  <script src="js/api.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/products.js"></script>
+</body>
+</html>
